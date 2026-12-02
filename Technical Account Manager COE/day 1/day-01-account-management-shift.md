@@ -116,14 +116,14 @@ What makes this particularly interesting is that quality cannot come at the cost
 ### Exercise 3: Quality talk track for a cheaper competitor
 **Scenario:** a client says, "Another vendor quoted ~30% lower day rates. Why should we pay more?"
 
-1. **Acknowledge:** "That's a fair question. Day rate is the easiest number to compare."
-2. **Reframe:** "What you're really buying is how much working software you get over the next year, and how cheaply you can keep changing it."
-3. **Explain cruft:** "Teams that skip tests and clean-up look fast for the first few weeks. After that every change gets slower and riskier."
-4. **Show how we prevent it:** "Our pods use TDD, CI/CD and pairing, and handle product, QA and ops inside the team."
+1. **Acknowledge:** "That's a fair question. I do understand that the numbers look comparable at first."
+2. **Reframe:** " Here the importnt thing to understand is how much of a working software we deliver by the end of next year and how affordable it is to keep maintaining the same."
+3. **Explain cruft:** "Teams that skip tests and clean-up look fast for the first few weeks. But with time and after each itration change gets slower and riskier."
+4. **Show how we prevent it:** "We use TDD, CI/CD and pairing, and handle product, QA and ops within our team."
 5. **Offer proof:** "Let's start with a short discovery or spike so you can see the quality for yourself before committing further."
 
 ## Reflection
-I'm not starting over in Account Management. I'm building on my customer success experience while learning to operate in a more consultative, engineering-driven environment. The biggest shift is moving from measuring product adoption to measuring business outcomes, and from coordinating internal teams to enabling an autonomous pod. I see this as an opportunity to expand my perspective beyond customer and account management into understanding the craft behind the solutions we deliver.
+I'm not starting over in Account Management. I'm building on my customer success and Account Management experience in SaaS while learning to operate in a more consultative, engineering-driven environment. The biggest shift is moving from measuring product adoption to measuring business outcomes, and from coordinating internal teams to enabling an autonomous pod. I see this as an opportunity to expand my perspective beyond customer and account management into understanding the craft behind the solutions we deliver.
 
 ## AI use
 - I wrote the first version of this file (the three shifts, the value that will stretch me and the reflection) myself.
