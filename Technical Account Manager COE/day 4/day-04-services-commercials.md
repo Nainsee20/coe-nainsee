@@ -77,7 +77,7 @@ A change request protects **both sides**: the client gets a clear price and time
 
 An SOW usually covers:
 
-Purpose and objectives, Scope of work, Deliverables, Timeline and milestones,Roles and responsibilities, Acceptance criteria, Pricing and payment terms, Assumptions, risks and constraints, Change management
+Purpose and objectives, Scope of work, Deliverables, Timeline and milestones, Roles and responsibilities, Acceptance criteria, Pricing and payment terms, Assumptions, risks and constraints, Change management
 
 **Assumptions.** The SOW has **no section called "Assumptions"**. They are scattered across the clauses as things the client must do. These are the ones that affect our timeline or billing:
 
@@ -164,7 +164,7 @@ Purpose and objectives, Scope of work, Deliverables, Timeline and milestones,Rol
 **Why I wrote it this way:** I start with the value to them, point to the SOW as a shared agreement rather than a rule I'm enforcing, give real options instead of a "no", and make the trade-off visible before anyone commits. The change request outline I'd send has: what changes from the SOW, how we'd deliver it, cost and timeline impact, and who signs it.
 
 ## Reflection
-In my SaaS role, saying yes to a customer request required an approved roadmap, and product and engineering team's forecast. It necessarily does not mean any money lost rather a feature swap. In a services account every yes is somebody's hours, and as the pod-margin exercise showed, two unplanned weeks can wipe out an engineer's whole month of profit. My instinct is to protect the best intrest of both parties, but here it has to go through the SOW: acknowledge the need, size it, and let the client choose with the cost in front of them. I also used to measure success by adoption and seat expansion; now I need to watch utilisation and margin as closely as client happiness.
+In my SaaS role, saying yes to a customer request required an approved roadmap, and product and engineering team's forecast. It necessarily does not mean any money lost rather a feature swap. In a services account every yes is somebody's hours, and as the pod-margin exercise showed, two unplanned weeks can wipe out an engineer's whole month of profit. My instinct is to protect the best interest of both parties, but here it has to go through the SOW: acknowledge the need, size it, and let the client choose with the cost in front of them. I also used to measure success by adoption and seat expansion; now I need to watch utilisation and margin as closely as client happiness.
 
 ## AI use
 
@@ -181,4 +181,3 @@ In my SaaS role, saying yes to a customer request required an approved roadmap, 
 4. When an engineer is unbilled because a client is late with access, can we charge for that time if the SOW lists the dependency as an assumption?
 
 ## Changes after review
--
