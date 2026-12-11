@@ -58,7 +58,7 @@ From Martin Fowler's *Is High Quality Software Worth the Cost?*:
 - External quality (UI, bugs) is visible to users. Internal quality (clean, well-structured code) isn't, but it decides how cheaply the software can be changed later.
 - Cruft, the gap between the code as it is and as it should be, makes every future change slower and riskier, and it builds up over time.
 - Low-quality code only looks faster for the first few weeks. After that, high-quality code is cheaper, so quality pays for itself.
-- Fowler cites research showing issues in low-quality code take more than twice as long to fix and have 15× the defect density.
+- A later study, Code Red (Tornhill and Borg, 2022), backs this up: low-quality code had 15× more defects, and fixing issues in it took more than twice as long.
 
 Commercially, this means a client comparing day rates is comparing the wrong number. What they should compare is the cost of each change over the life of the product, and that's where a craft team wins.
 
@@ -138,5 +138,6 @@ I'm not starting over in Account Management. I'm building on my customer success
 
 ## Changes after review
 - 2026-12-01: Added the sections the reviewer flagged as missing: quality as a commercial argument, extreme ownership in a remote-first team, the Industrial Logic feedback articles, all five planner criteria, date, time spent, AI use and open questions. Added real examples from my previous role to Exercise 1,2 and 3. Kept my original three shifts, value choice and reflection.
+- 2026-12-04: Credited the 15× / 2× figures to the Code Red study (Tornhill and Borg, 2022), not Fowler, to match Day 3.
 
 ---
