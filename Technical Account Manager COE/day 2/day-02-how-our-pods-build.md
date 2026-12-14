@@ -99,9 +99,19 @@ The practice I found hardest to explain was Pair programming.
 
 Pairing was hardest because a client's first reaction is "I'm paying two people for one task." The benefits (fewer mistakes, shared knowledge) are real but show up later, so they're harder to sell than the cost, which is visible straight away.
 
+**What was new for me.** In my SaaS role the engineering team was out of sight. Customers bought a finished product, and my conversations were about features, adoption and renewals, never about *how* the software was built. I realised that in services, the way we build *is* the product. A client is paying for TDD, pairing and CI because those habits make each change cheaper and safer, so as an AM I have to explain them as clearly as I used to explain a feature.
+
+The idea that surprised me most was continuous delivery: release becomes a business decision, not a technical event. In SaaS, release dates were set by engineering and I passed them on to customers. Here I can tell a client "you decide when to go live", and that's a stronger promise than any date.
+
+DORA was also new to me. If I were explaining it to a customer from my old role, I'd compare it to the health score we used for accounts: a few numbers that show at a glance whether things are fine, with speed and stability side by side so nobody has to trade one for the other.
+
+What I'd still struggle with on a client call is a follow-up challenge, such as "show me that pairing actually cut our bug count" or "what's a good deployment frequency for a team our size?" I can explain the ideas, but I don't yet have real Incubyte numbers to back them up. That's why my open questions ask how experienced AMs answer these. I am also trying to understand the projects each team and POD is working on and get more technical depth.
+
+
 ## AI use
 - I wrote the glossary (rows 1–19) myself in the first version of this file.
 - For this update, I used Claude (Cowork) to draft the Key learnings and to check the current DORA metrics (recovery time has been renamed, and rework rate was added in 2024).
+- After review, Claude (Claude Code) drafted the expanded reflection from my notes. 
 
 ## Open questions
 1. Do we share DORA metrics with clients directly, for example in the Monthly Readout? If so, which ones do clients find most useful?
@@ -110,5 +120,6 @@ Pairing was hardest because a client's first reaction is "I'm paying two people 
 
 ## Changes after review
 - 2026-12-01: Added the success criteria from the planner, key learnings, the Recovery time explanation (row 20), the fifth DORA measure, rework rate (row 21), two-minute scripts for the CoE call, reflection, AI use and open questions.
+- 2026-12-08: Expanded the reflection, as the reviewer asked, with what was new for me coming from SaaS: how we build as part of what the client buys, continuous delivery making release a business decision, DORA compared to an account health score, and what I'd still struggle to answer on a client call.
 
 ---
