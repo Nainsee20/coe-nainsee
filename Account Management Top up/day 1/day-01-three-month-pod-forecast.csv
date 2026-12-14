@@ -1,0 +1,27 @@
+﻿Month,Person,Working days on pod,Public holidays,Leave days,Unbilled days (handover / ramp-up),Billable days,Billable hours,Bill rate per hr ($),Revenue ($),Cost per hr ($),Paid hours,Cost ($),Margin ($),Margin %,Revenue with 10% discount ($),Margin with 10% discount ($),Margin % with discount,Extra unbilled days (scenario),Revenue with one engineer unbilled ($),Margin with one engineer unbilled ($),Margin % with one engineer unbilled
+Jan 2027,Tech lead,21,1,0,0,=C2-D2-E2-F2,=G2*8,60,=H2*I2,30,=C2*8,=L2*K2,=J2-M2,"=ROUND(N2/J2*100,1)",=J2*0.9,=P2-M2,,0,=(G2-S2)*8*I2,=T2-M2,
+Jan 2027,Engineer A,21,1,3,0,=C3-D3-E3-F3,=G3*8,45,=H3*I3,22,=C3*8,=L3*K3,=J3-M3,"=ROUND(N3/J3*100,1)",=J3*0.9,=P3-M3,,0,=(G3-S3)*8*I3,=T3-M3,
+Jan 2027,Engineer B,21,1,0,0,=C4-D4-E4-F4,=G4*8,45,=H4*I4,22,=C4*8,=L4*K4,=J4-M4,"=ROUND(N4/J4*100,1)",=J4*0.9,=P4-M4,,0,=(G4-S4)*8*I4,=T4-M4,
+Jan 2027,Engineer C (leaving 12 Feb),21,1,0,0,=C5-D5-E5-F5,=G5*8,45,=H5*I5,22,=C5*8,=L5*K5,=J5-M5,"=ROUND(N5/J5*100,1)",=J5*0.9,=P5-M5,,0,=(G5-S5)*8*I5,=T5-M5,
+Jan 2027,QA engineer,21,1,0,0,=C6-D6-E6-F6,=G6*8,38,=H6*I6,18,=C6*8,=L6*K6,=J6-M6,"=ROUND(N6/J6*100,1)",=J6*0.9,=P6-M6,,0,=(G6-S6)*8*I6,=T6-M6,
+Jan 2027 total,,,,,,,=SUM(H2:H6),,=SUM(J2:J6),,=SUM(L2:L6),=SUM(M2:M6),=SUM(N2:N6),"=ROUND(N7/J7*100,1)",=SUM(P2:P6),=SUM(Q2:Q6),"=ROUND(Q7/P7*100,1)",,=SUM(T2:T6),=SUM(U2:U6),"=ROUND(U7/T7*100,1)"
+Feb 2027,Tech lead,20,0,2,0,=C8-D8-E8-F8,=G8*8,60,=H8*I8,30,=C8*8,=L8*K8,=J8-M8,"=ROUND(N8/J8*100,1)",=J8*0.9,=P8-M8,,0,=(G8-S8)*8*I8,=T8-M8,
+Feb 2027,Engineer A,20,0,0,0,=C9-D9-E9-F9,=G9*8,45,=H9*I9,22,=C9*8,=L9*K9,=J9-M9,"=ROUND(N9/J9*100,1)",=J9*0.9,=P9-M9,,0,=(G9-S9)*8*I9,=T9-M9,
+Feb 2027,Engineer B,20,0,0,0,=C10-D10-E10-F10,=G10*8,45,=H10*I10,22,=C10*8,=L10*K10,=J10-M10,"=ROUND(N10/J10*100,1)",=J10*0.9,=P10-M10,,0,=(G10-S10)*8*I10,=T10-M10,
+Feb 2027,Engineer C (leaving 12 Feb),10,0,0,0,=C11-D11-E11-F11,=G11*8,45,=H11*I11,22,=C11*8,=L11*K11,=J11-M11,"=ROUND(N11/J11*100,1)",=J11*0.9,=P11-M11,,0,=(G11-S11)*8*I11,=T11-M11,
+Feb 2027,Engineer D (joining 1 Feb),20,0,0,10,=C12-D12-E12-F12,=G12*8,45,=H12*I12,22,=C12*8,=L12*K12,=J12-M12,"=ROUND(N12/J12*100,1)",=J12*0.9,=P12-M12,,0,=(G12-S12)*8*I12,=T12-M12,
+Feb 2027,QA engineer,20,0,0,0,=C13-D13-E13-F13,=G13*8,38,=H13*I13,18,=C13*8,=L13*K13,=J13-M13,"=ROUND(N13/J13*100,1)",=J13*0.9,=P13-M13,,0,=(G13-S13)*8*I13,=T13-M13,
+Feb 2027 total,,,,,,,=SUM(H8:H13),,=SUM(J8:J13),,=SUM(L8:L13),=SUM(M8:M13),=SUM(N8:N13),"=ROUND(N14/J14*100,1)",=SUM(P8:P13),=SUM(Q8:Q13),"=ROUND(Q14/P14*100,1)",,=SUM(T8:T13),=SUM(U8:U13),"=ROUND(U14/T14*100,1)"
+Mar 2027,Tech lead,23,1,0,0,=C15-D15-E15-F15,=G15*8,60,=H15*I15,30,=C15*8,=L15*K15,=J15-M15,"=ROUND(N15/J15*100,1)",=J15*0.9,=P15-M15,,0,=(G15-S15)*8*I15,=T15-M15,
+Mar 2027,Engineer A,23,1,0,0,=C16-D16-E16-F16,=G16*8,45,=H16*I16,22,=C16*8,=L16*K16,=J16-M16,"=ROUND(N16/J16*100,1)",=J16*0.9,=P16-M16,,0,=(G16-S16)*8*I16,=T16-M16,
+Mar 2027,Engineer B,23,1,0,0,=C17-D17-E17-F17,=G17*8,45,=H17*I17,22,=C17*8,=L17*K17,=J17-M17,"=ROUND(N17/J17*100,1)",=J17*0.9,=P17-M17,,22,=(G17-S17)*8*I17,=T17-M17,
+Mar 2027,Engineer D (joining 1 Feb),23,1,0,0,=C18-D18-E18-F18,=G18*8,45,=H18*I18,22,=C18*8,=L18*K18,=J18-M18,"=ROUND(N18/J18*100,1)",=J18*0.9,=P18-M18,,0,=(G18-S18)*8*I18,=T18-M18,
+Mar 2027,QA engineer,23,1,2,0,=C19-D19-E19-F19,=G19*8,38,=H19*I19,18,=C19*8,=L19*K19,=J19-M19,"=ROUND(N19/J19*100,1)",=J19*0.9,=P19-M19,,0,=(G19-S19)*8*I19,=T19-M19,
+Mar 2027 total,,,,,,,=SUM(H15:H19),,=SUM(J15:J19),,=SUM(L15:L19),=SUM(M15:M19),=SUM(N15:N19),"=ROUND(N20/J20*100,1)",=SUM(P15:P19),=SUM(Q15:Q19),"=ROUND(Q20/P20*100,1)",,=SUM(T15:T19),=SUM(U15:U19),"=ROUND(U20/T20*100,1)"
+Quarter total,,,,,,,=H7+H14+H20,,=J7+J14+J20,,=L7+L14+L20,=M7+M14+M20,=N7+N14+N20,"=ROUND(N21/J21*100,1)",=P7+P14+P20,=Q7+Q14+Q20,"=ROUND(Q21/P21*100,1)",,=T7+T14+T20,=U7+U14+U20,"=ROUND(U21/T21*100,1)"
+
+Notes:
+"Sample pod for the fictional BrightPath Clinics account. Rates and costs are the example numbers from COE Day 4, not real Incubyte rates or salaries."
+"8 hours a day. Working days are weekdays in each month while the person is on the pod. Public holidays are example days. Cost is paid for every working day, including holidays and leave."
+"Engineer D shadows Engineer C for two weeks in February (unbilled handover). Engineer C leaves after 12 February."
+"Scenario columns: a 10% discount on every rate, and Engineer B unbilled for all of March (for example waiting on client access)."
