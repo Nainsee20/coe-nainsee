@@ -121,16 +121,16 @@ As practice, here's an update for a sample incident on the BrightPath Clinics ac
 >
 > **What we need from BrightPath**
 > - Confirm the EHR upgrade date by Friday 8 January.
-> - Customer to approve our test environment access by 22 December. We're sending the request today.
+> - Customer to approve our test environment access by 11 January. We're sending the request today.
 >
 > **What we'll do**
-> - Complete the integration by [Monday 25 January].
+> - Complete the integration by Monday 25 January.
 > - Send the updated training guide by 26 January, ahead of your front-desk training in the week of 1 February.
 > - Send a short status update every Friday until release.
 >
-> **Between release and training:** [v2 stays off for front-desk staff until they're trained / we'll provide extra support from 29 January].
+> **Between release and training:** v2 stays off for front-desk staff until they're trained.
 >
-> **If the EHR date moves again:** the release date would probably move too. I'll tell you straight away and send a revised date within [two working days].
+> **If the EHR date moves again:** the release date would probably move too. I'll tell you straight away and send a revised date within two working days.
 >
 > **Cost:** there's no charge for the extra integration work caused by this upgrade.
 >
