@@ -1,6 +1,6 @@
 # Part 1 · Day 5 — US Healthcare Context
 
-**Date completed:**  2026-12-08 · **Time spent:** 3 ~<hours>
+**Date completed:**  2026-12-08 · **Time spent:** 3 hours
 
 ## Success criteria
 | Criterion (copied from the planner) | Done? | Evidence (link or section below) |
