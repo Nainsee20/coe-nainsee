@@ -102,7 +102,7 @@ quadrantChart
 | 5 min | What's changed for BrightPath this quarter | VP Revenue Cycle | Start with their world: new clinics, payer changes, budget |
 | 15 min | Progress against your goals: registration-error denials, front-desk minutes per patient, eligibility checks automated vs done on portals | Me + VP Revenue Cycle | Results in their numbers, with the trend |
 | 10 min | How the pod delivered: release frequency, lead time, change fail rate, incidents and what we fixed | Tech lead | Evidence behind the results, including what went wrong |
-| 10 min | Risks and asks: payer enrollment delays, EHR upgrade in Q2, PHI access for testing | Me + CTO | Raise risks early, agree owners |
+| 10 min | Risks and asks: payer enrollment delays, EHR upgrade in January, PHI access for testing | Me + CTO | Raise risks early, agree owners |
 | 15 min | Next quarter: priorities and one idea from us (automating claim status checks to catch denials earlier) | VP Revenue Cycle + me | Their priorities first; our idea framed as their problem |
 | 5 min | Mutual action plan | Me | Who does what by when, on both sides |
 
