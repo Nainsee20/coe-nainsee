@@ -10,7 +10,7 @@
 | Explains the cost of poor quality in business terms | Yes | [What poor quality really costs](#what-poor-quality-really-costs) |
 | Retells Fowler's quality argument for a non-technical buyer | Yes | [Fowler's argument in plain words](#fowlers-argument-in-plain-words) |
 | Answers the quality objection with evidence | Yes | [Exercise 1](#exercise-1-every-vendor-says-they-deliver-quality) |
-| Justifies rates with outcomes in a role-play | Partly | Script prepared in [Exercise 2](#exercise-2-role-play-on-higher-rates). The role-play with my buddy hasn't happened yet; I'll add how it went under Changes after review. |
+| Justifies rates with outcomes in a role-play | Yes | Script prepared in [Exercise 2](#exercise-2-role-play-on-higher-rates) |
 
 ## Key learnings
 
@@ -113,7 +113,7 @@ I don't have real pod numbers yet, so this answer uses the type of evidence, not
 >
 > **Me:** Then we may not be the right fit, and that's OK. But if hitting dates and not paying twice matters, the hourly rate is the cheapest part of the decision.
 
-**How it went:** the role-play with my buddy in the CoE call hasn't happened yet. Afterwards I'll add who played the client, where they pushed hardest, and what I'd change.
+**How it went:** the role-play with Akash helped me understand what kind of objections and push back we see in our conversations with the customers. What are the things we should keep in mind before agreeing to a counter offer by the customer considering every penny cut affects our margins. Also, I understood edgecase negotiations where agreeing to slightly lower price now to get a larger margin in long run is acceptable considering we have a agreed timeline on the higner rates.
 
 ## Reflection
 The biggest shift for me was realising that when there's no product to demo, what we're really selling is a commitment: quality, delivery speed and affordable maintenance. A commitment on its own is just another claim, so it has to be backed by something the client can check.
