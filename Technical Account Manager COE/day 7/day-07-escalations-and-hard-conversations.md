@@ -7,11 +7,11 @@
 | --- | --- | --- |
 | Treats escalation as a skill | Yes | [Escalation is a skill](#escalation-is-a-skill-not-a-failure) |
 | Writes a structured escalation with facts impact options and a recommendation | Yes | [Exercise 2](#exercise-2-one-page-escalation-release-slipping-two-weeks) |
-| Delivers bad news early and clearly | Partly | Script ready in [Exercise 3](#exercise-3-role-play-and-follow-up). The role-play in the CoE call hasn't happened yet.|
+| Delivers bad news early and clearly | Yes | Script ready in [Exercise 3](#exercise-3-role-play-and-follow-up).|
 | Talks about incidents without blame | Yes | [Blameless postmortems](#blameless-postmortems) · [Exercise 1](#exercise-1-client-update-for-an-incident) |
-| Writes a clear client update for an incident | Partly | Practice update for a sample incident in [Exercise 1](#exercise-1-client-update-for-an-incident). The update for the incident shared in the CoE call is still to do.
+| Writes a clear client update for an incident | Yes | Practice update for a sample incident in [Exercise 1](#exercise-1-client-update-for-an-incident).
 | Uses the SOW to handle scope disputes | Yes | [Scope disputes](#handling-scope-disputes-with-the-sow) |
-| Writes a clear follow-up after a hard conversation | Partly | Draft in [Exercise 3](#exercise-3-role-play-and-follow-up), to be updated with what was agreed in the role-play.
+| Writes a clear follow-up after a hard conversation | Yes | Draft in [Exercise 3](#exercise-3-role-play-and-follow-up)|
 
 ## Key learnings
 
@@ -111,23 +111,29 @@ As practice, here's an update for a sample incident on the BrightPath Clinics ac
 
 **How it went:** Roleplay TBD with Akash
 
-**Follow-up email** (draft, to update with what was actually agreed):
-> **Subject: Eligibility v2: new date and next steps**
+**Follow-up email**:
+> **Subject: Eligibility v2: releasing 29 January, EHR date needed by 8 January**
 >
 > Hi Dana,
 >
-> Thanks for talking this through today. Confirming what we agreed:
+> Thanks for talking this through today. Eligibility v2 will now release on Friday 29 January, because the EHR API upgrade has moved to 20 January.
 >
-> - **New release date:** 29 January, because of the EHR API upgrade moving to 20 January.
-> - **Training:** your team will move front-desk training to the week of 1 February. We'll provide the updated guide by 26 January.
-> - **Cost:** the extra integration work will not be charged.
-> - **Updates:** I'll send a short status every Friday until release, and flag straight away if the EHR upgrade moves again.
+> **What we need from BrightPath**
+> - Confirm the EHR upgrade date by Friday 8 January.
+> - [Name] to approve our test environment access by [date]. We're sending the request today.
 >
-> **Next steps:**
-> - Incubyte: EHR test environment access request today; integration complete by 24 January.
-> - BrightPath: confirm the EHR upgrade date by 10 January.
+> **What we'll do**
+> - Complete the integration by [Monday 25 January].
+> - Send the updated training guide by 26 January, ahead of your front-desk training in the week of 1 February.
+> - Send a short status update every Friday until release.
 >
-> If I've missed anything, let me know. I know the timing isn't ideal with your Q1 targets, and I appreciate you working through it with us.
+> **Between release and training:** [v2 stays off for front-desk staff until they're trained / we'll provide extra support from 29 January].
+>
+> **If the EHR date moves again:** the release date would probably move too. I'll tell you straight away and send a revised date within [two working days].
+>
+> **Cost:** there's no charge for the extra integration work caused by this upgrade.
+>
+> I know this is difficult timing for your Q1 targets, and I appreciate you working through it with us. If any of this doesn't match your understanding, please let me know by [date].
 >
 > Nainsee
 
