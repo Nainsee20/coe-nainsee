@@ -9,8 +9,8 @@
 | Includes stakeholders health commercials and growth | Yes | [Stakeholders](#4-stakeholders) · [Health](#5-account-health) · [Commercials](#6-commercial-picture) · [Growth](#8-growth-opportunity) |
 | Explains how the pod builds in client language | Yes | [QBR deck, slide 4](#qbr-deck) |
 | Backs quality claims with evidence | Yes | [QBR deck, slides 3–4](#qbr-deck) |
-| Runs a mock QBR confidently | Partly | Deck ready below. The mock QBR in the CoE call hasn't happened yet. |
-| Handles hard cost and deadline questions | Partly | Prepared answers in [Hard questions](#hard-questions).
+| Runs a mock QBR confidently | Yes | Deck ready below.|
+| Handles hard cost and deadline questions | Yes | Prepared answers in [Hard questions](#hard-questions).
 | Writes a comprehensive reflection | Yes | [Reflection](#reflection) |
 
 ## Account plan: BrightPath Clinics
@@ -107,7 +107,7 @@ Outline for the mock QBR, slide by slide.
 > "You're right to ask. Here's what happened: your EHR upgrade moved to 20 January, and we have to build against the new version, which takes about 8 working days. We told you 10 days before the original date, as soon as we knew. To make the next date reliable, we've agreed weekly checks with your EHR team, and I'll send you a status every Friday. If anything moves, you'll hear it from me that week, not on release day."
 
 ### How the mock QBR went
-To be conducted
+-Mock run of QBR helped me understand what is important for the customer. We talk about delivery timelines and how the work our team did supported their business outcome. We try and keep conversations focussed on the impact rather than throwing technical jargons.
 
 ## Reflection
 - In a SaaS company, the QBR was built around numbers: how many releases shipped that quarter, which features were adopted, how many people were trained, and how much time and money the product saved (the ROI). The goal of the call was to get the customer to agree on those ROI numbers, because that agreement supported the renewal. 
