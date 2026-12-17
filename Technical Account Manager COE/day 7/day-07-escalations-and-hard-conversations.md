@@ -109,7 +109,8 @@ As practice, here's an update for a sample incident on the BrightPath Clinics ac
 **Opening lines for the call** (with the VP Revenue Cycle):
 > "I want to start with some bad news, so you hear it from me first. Eligibility v2 won't make 15 January. Our realistic date is 29 January. Here's why, what it means for your training plan, and what I'd recommend."
 
-**How it went:** Roleplay TBD with Akash
+**How it went:** 
+- Akash helped me point out how can we make sure that despite the current blockers what are possible work arounds, How can we make sure that we give the customer a clear picture of the impact and minimise the damage. what are the things where we can absorb charges as a goodwill.
 
 **Follow-up email**:
 > **Subject: Eligibility v2: releasing 29 January, EHR date needed by 8 January**
@@ -120,7 +121,7 @@ As practice, here's an update for a sample incident on the BrightPath Clinics ac
 >
 > **What we need from BrightPath**
 > - Confirm the EHR upgrade date by Friday 8 January.
-> - [Name] to approve our test environment access by [date]. We're sending the request today.
+> - Customer to approve our test environment access by 22 December. We're sending the request today.
 >
 > **What we'll do**
 > - Complete the integration by [Monday 25 January].
@@ -133,7 +134,7 @@ As practice, here's an update for a sample incident on the BrightPath Clinics ac
 >
 > **Cost:** there's no charge for the extra integration work caused by this upgrade.
 >
-> I know this is difficult timing for your Q1 targets, and I appreciate you working through it with us. If any of this doesn't match your understanding, please let me know by [date].
+> I know this is difficult timing for your Q1 targets, and I appreciate you working through it with us. If any of this doesn't match your understanding, please let me know by coming Monday.
 >
 > Nainsee
 
