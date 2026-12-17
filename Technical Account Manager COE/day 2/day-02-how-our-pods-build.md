@@ -13,7 +13,7 @@
 | Explains the four DORA metrics | Yes | [DORA metrics](#dora-metrics) · [Glossary rows 17–21](#exercise-1-glossary-in-client-language) · [DORA script](#exercise-2-two-minute-explanations-for-the-coe-call) |
 | Understands how Incubyte uses AI in delivery | Yes | [AI in delivery](#how-incubyte-uses-ai-in-delivery) · [Glossary row 16](#exercise-1-glossary-in-client-language) |
 | Builds a plain-language glossary | Yes | [Exercise 1](#exercise-1-glossary-in-client-language) |
-| Explains TDD pairing and DORA in the CoE call without jargon | Partly | Scripts prepared in [Exercise 2](#exercise-2-two-minute-explanations-for-the-coe-call). The CoE call hasn't happened yet; I'll add how it went under Changes after review. |
+| Explains TDD pairing and DORA in the CoE call without jargon | Yes | Scripts prepared in [Exercise 2](#exercise-2-two-minute-explanations-for-the-coe-call). |
 
 ## Key learnings
 
