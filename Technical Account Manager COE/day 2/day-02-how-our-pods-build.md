@@ -13,7 +13,7 @@
 | Explains the four DORA metrics | Yes | [DORA metrics](#dora-metrics) · [Glossary rows 17–21](#exercise-1-glossary-in-client-language) · [DORA script](#exercise-2-two-minute-explanations-for-the-coe-call) |
 | Understands how Incubyte uses AI in delivery | Yes | [AI in delivery](#how-incubyte-uses-ai-in-delivery) · [Glossary row 16](#exercise-1-glossary-in-client-language) |
 | Builds a plain-language glossary | Yes | [Exercise 1](#exercise-1-glossary-in-client-language) |
-| Explains TDD pairing and DORA in the CoE call without jargon | Yes | Scripts prepared in [Exercise 2](#exercise-2-two-minute-explanations-for-the-coe-call). |
+| Explains TDD pairing and DORA in the CoE call without jargon | Yes | Scripts prepared in [Exercise 2](#exercise-2-two-minute-explanations-for-the-coe-call). The call was good - Akash helped me understand the instances where bringing these up in customer discussions can add value and help proving Incubyte value proposition|
 
 ## Key learnings
 
@@ -92,7 +92,8 @@ Prepared for the CoE call. Each is written to be said out loud in under two minu
 **DORA metrics**
 > These are a simple health check on how we deliver, based on years of industry research. They answer four questions: how often do we release, how long does a finished change take to reach your users, how often does a release cause a problem, and how fast do we fix it when it does. The first two tell you about speed, the last two about safety. Strong teams do well on both, so you don't have to choose between fast and reliable. We can share these numbers with you regularly so you can see delivery health for yourself.
 
-**How it went:** the CoE call hasn't happened yet. I'll add what went well and what I'd change under Changes after review.
+**How it went:**
+- I had this discussion with Akash. The call was good - Akash helped me understand the instances where bringing these up in customer discussions can add value and help proving Incubyte value proposition.
 
 ## Reflection
 The practice I found hardest to explain was Pair programming.
