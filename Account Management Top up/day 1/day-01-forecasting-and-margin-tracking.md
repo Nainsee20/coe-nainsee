@@ -39,7 +39,7 @@ Common mistakes the source warns about:
 | Working days | Weekdays in the month: 20 to 23 days, so revenue changes month to month even with the same team |
 | Leave | Planned leave days. We pay for them but can't bill them |
 | Public holidays | The pod's holiday calendar. Paid, not billed |
-| Ramp-ups | A joiner's first days, often shadowing or onboarding, which are frequently unbilled (the Day 4 sample SOW makes onboarding and handover overlap non-billable) |
+| Ramp-ups | A joiner's first days, often shadowing or onboarding, which are frequently unbilled |
 | Roll-offs | A leaver's last day, and any handover period |
 | Cost per person | Fully loaded cost per hour or month. Paid whether or not the hours are billed |
 
