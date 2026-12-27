@@ -7,7 +7,7 @@
 | --- | --- | --- |
 | Explains how services revenue works | Yes | [How services revenue works](#how-services-revenue-works) |
 | Compares time-and-materials and fixed-price contracts | Yes | [T&M vs fixed price](#time-and-materials-vs-fixed-price) |
-| Reads an SOW and identifies assumptions and change control | Yes | [What an SOW contains](#what-a-statement-of-work-contains) · [Exercise 1](#exercise-1-reading-the-sample-sow) |
+| Reads an SOW and identifies assumptions and change control | Yes | [What an SOW contains](#what-a-statement-of-work-contains) · [Exercise 1](#exercise-1-reading-an-sow) |
 | Explains utilisation and project margin | Yes | [Services metrics](#services-metrics) |
 | Calculates pod margin and the impact of unbilled time | Yes | [Exercise 2](#exercise-2-pod-margin-and-two-weeks-of-unbilled-time) |
 | Handles an out-of-scope request professionally | Yes | [How scope creep shows up](#how-scope-creep-shows-up) · [Exercise 3](#exercise-3-a-client-asks-for-work-outside-the-sow) |
@@ -72,44 +72,39 @@ A change request protects **both sides**: the client gets a clear price and time
 
 ## Exercises
 
-### Exercise 1: Reading the sample SOW
+### Exercise 1: Reading an SOW
 **What the SOW is:** SOW is a formal document that defines what work will be done in a project, how it will be done, and on what terms. It is usually agreed between a client and a vendor, contractor or consultancy, and it is often attached to a broader contract such as an MSA (Master Services Agreement).
 
 An SOW usually covers:
 
 Purpose and objectives, Scope of work, Deliverables, Timeline and milestones, Roles and responsibilities, Acceptance criteria, Pricing and payment terms, Assumptions, risks and constraints, Change management
 
-**Assumptions.** The SOW has **no section called "Assumptions"**. They are scattered across the clauses as things the client must do. These are the ones that affect our timeline or billing:
+**Assumptions to look for.** They aren't always in a section called "Assumptions". Often they're written as things the client must do, so I'd read the whole document for them. Common ones that affect our timeline or billing:
 
-| Assumption (where it sits) | What happens if it breaks |
+| Typical assumption | What happens if it breaks |
 | --- | --- |
-| Client accepts each candidate in writing before they start or bill (2.1), and signs an Authorization Letter for each person (4c) | A slow approval means our PO sits on the bench unbilled, which is exactly the margin hit from Exercise 2 |
-| Client gives access to Jira, Confluence, its collaboration platform, AI coding agents and its secure environment (2.12, 6) | The PO can't work, and onboarding (unbilled, see below) drags on |
-| Client PMs are available in a daily Pacific-time overlap window, 7:00–9:30 am, for decisions (2.3, 2.6) | Work gets blocked. The SOW handles this with "provisional decisions" the PO may take and the PM may reverse |
-| Client writes down the delivery KPIs, how they're calculated and their targets (2.9) | The PO is measured against targets nobody has defined |
-| Client's own Project Lead confirms in writing that each PO is "ramp-certified" (2.8) | There's no time limit on this, so certification can stall |
-| No access to patient health data (PHI) is needed. If it is, a Business Associate Agreement must be signed first (2.12, 6) | Defect triage that needs real data waits on a legal document |
-| Engineering in the pods is partly run by other vendors, and we aren't responsible for their delivery (2.7) | Our PO's KPIs can slip because of another vendor's work |
-| Holiday coverage for sprint ceremonies is agreed in advance (2.3) | Gaps in ceremonies, and friction with the client |
+| The client gives access to its tools and environments on time | The team can't work, and the time may go unbilled |
+| Someone on the client side is available to make decisions | Work gets blocked, or the team guesses and has to redo it |
+| The client reviews and approves within an agreed time | Start dates and sign-offs slip, with people waiting |
+| Success measures are agreed and written down | We're judged against targets nobody has defined |
+| Sensitive data, such as PHI, isn't needed, or the right agreement is signed first | Work that needs real data waits on a legal document |
+| Other vendors deliver their part on time | Our dates slip because of someone else's work |
 
-**The ones a client could most easily break:** slow candidate approval and slow access. Both cost us billable time we never get back. Next is **PM availability in the overlap window**: if the client's PMs keep missing it, the POs can't make the bigger decisions, and the whole point of the engagement (fewer decisions made without product) is lost.
+**The ones a client could most easily break:** slow access and slow approvals. Both cost us billable time we never get back.
 
-**The change process (Section 7):**
-- **What needs a change request:** any change to the requirements, any new work outside scope, the out-of-scope list (owning roadmap or pricing, talking directly to the client's customers or partners, recruiting or staffing for the client or other vendors), more than four people, or any rate change.
-- **How it's approved and recorded:** the change is written up as a change request and **signed by both parties before any work starts**.
-- **What it doesn't say:** who raises a change, who estimates it, how fast the other side has to answer, or what happens if they don't agree. It also doesn't name who can sign for each side.
-- **Changes the client can make without a change request:** move a PO to a different pod, change the KPIs or their targets on 10 business days' notice, or ask for a PO to be replaced.
+**What to check in the change process:**
+- What counts as a change, and what the client can change without one.
+- Who raises it, who estimates it and who can sign for each side.
+- How fast each side has to answer, and what happens if they don't agree.
+- That written approval is needed **before any work starts**.
 
-**Missing or vague compared with the guide above:**
-- **No assumptions section.** As an AM I'd have to dig through the clauses to argue that an assumption broke.
-- **No acceptance criteria for our service.** The service levels are said to be in "Attachment A", but there's no Attachment A in the document.
-- **Placeholders left in a signed document:** the MSA date is "[DATE]", the start date is blank, the pod names are in brackets, and the onboarding terms still read "[not billable]" and "[80] hours".
-- **Wrong cross-references and numbering:** decision rights are pointed to Section 2.5 but sit in 2.6; the fee terms point to 2.7 and 2.10(b) for onboarding and replacement, which are really 2.8 and 2.11(b); "Section 8" is meant to be Section 6; the lists jump straight to "(dc)", "(c)" or "(d)"; and Section 4 has two "(d)" clauses. In a dispute, wrong references weaken our position.
-- **Change control is a single paragraph**, with no owner, no timelines and no template.
+**What to check before an SOW is signed:**
+- Assumptions and acceptance criteria are stated clearly, not left for someone to work out later.
+- Every attachment it mentions is actually there.
+- No blanks or placeholders are left, and the cross-references are right. In a dispute, mistakes like these weaken our position.
+- It says who decides, who recommends and who is informed.
 
-**What it does well:** the **decision-rights table** (2.6) says clearly, decision by decision, who decides, who recommends and who is informed. It even covers urgent decisions outside the overlap window. That's the governance section the guide asks for, and it's much clearer than a generic "who can approve what".
-
-**The margin angle (linking to Exercise 2):** being T&M, the client carries the cost risk, but several clauses give unbilled time to us: up to 80 onboarding hours per PO, at least 10 business days of shadowing whenever a PO is replaced, and no invoicing for holidays, absence or vacancy. On a four-person account, one replacement plus holidays could cost a noticeable share of the year's margin. Keeping POs stable and staying ahead of approvals and access is how the AM protects it.
+**The margin angle (linking to Exercise 2):** on T&M the client carries the cost risk, but any time the contract makes unbilled, such as onboarding, handovers or gaps between people, comes out of our margin. I'd look for those terms first, then protect the margin by keeping the team stable and staying ahead of access and approvals.
 
 ### Exercise 2: Pod margin and two weeks of unbilled time
 **Sample pod** (example numbers I chose for the exercise, not real Incubyte rates or salaries). I assume 160 billable hours per person per month, and the costs are fully loaded.
@@ -170,7 +165,7 @@ In my SaaS role, saying yes to a customer request required an approved roadmap, 
 
 - I used Claude (Claude Code) to read the three sources, draft the key learnings tables.
 - The formulas are checked against the NetSuite article. Claude calculated the pod numbers (51.1% → 45.8%);
-- For Exercise 1, Claude drafted the assumptions table, the change-process summary and the list of gaps.
+- For Exercise 1, Claude drafted the assumptions table and the checklists, and later rewrote them as general lessons.
 - I wrote the reflection comparing my past experience with new learnings.
 
 ## Open questions
@@ -181,3 +176,4 @@ In my SaaS role, saying yes to a customer request required an approved roadmap, 
 4. When an engineer is unbilled because a client is late with access, can we charge for that time if the SOW lists the dependency as an assumption?
 
 ## Changes after review
+- Rewrote Exercise 1 as general lessons, with no details from a specific SOW.
