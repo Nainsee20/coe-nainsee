@@ -9,8 +9,8 @@
 | Includes stakeholders health commercials and growth | Yes | [Stakeholders](#4-stakeholders) · [Health](#5-account-health) · [Commercials](#6-commercial-picture) · [Growth](#8-growth-opportunity) |
 | Explains how the pod builds in client language | Yes | [QBR deck, slide 4](#qbr-deck) |
 | Backs quality claims with evidence | Yes | [QBR deck, slides 3–4](#qbr-deck) |
-| Runs a mock QBR confidently | Yes | Deck ready below.|
-| Handles hard cost and deadline questions | Yes | Prepared answers in [Hard questions](#hard-questions).
+| Runs a mock QBR confidently | Partly | Deck ready below. The write-up of how the mock QBR went is still to do. |
+| Handles hard cost and deadline questions | Partly | Prepared answers in [Hard questions](#hard-questions). How I answered them in the mock QBR is still to do. |
 | Writes a comprehensive reflection | Yes | [Reflection](#reflection) |
 
 ## Account plan: BrightPath Clinics
