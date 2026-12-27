@@ -7,7 +7,7 @@
 | --- | --- | --- |
 | Treats escalation as a skill | Yes | [Escalation is a skill](#escalation-is-a-skill-not-a-failure) |
 | Writes a structured escalation with facts impact options and a recommendation | Yes | [Exercise 2](#exercise-2-one-page-escalation-release-slipping-two-weeks) |
-| Delivers bad news early and clearly | Yes | Script ready in [Exercise 3](#exercise-3-role-play-and-follow-up).|
+| Delivers bad news early and clearly | Partly | Script ready in [Exercise 3](#exercise-3-role-play-and-follow-up). The write-up of how the role-play went is still to do. |
 | Talks about incidents without blame | Yes | [Blameless postmortems](#blameless-postmortems) · [Exercise 1](#exercise-1-client-update-for-an-incident) |
 | Writes a clear client update for an incident | Yes | Practice update for a sample incident in [Exercise 1](#exercise-1-client-update-for-an-incident).
 | Uses the SOW to handle scope disputes | Yes | [Scope disputes](#handling-scope-disputes-with-the-sow) |
